@@ -1,0 +1,13 @@
+{
+  "name": "toplama-app",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "mkdir -p dist && cp -r src/* dist/",
+    "dev": "npx serve src"
+  },
+  "dependencies": {
+    "@capacitor/android": "^5.0.0",
+    "@capacitor/core": "^5.0.0",
+    "@capacitor/cli": "^5.0.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "toplama-app",
+  "version": "1.0.0",
+  "description": "İki sayıyı toplayan Android uygulaması",
+  "scripts": {
+    "build": "echo 'Build completed'",
+    "sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/cli": "^6.0.0"
+  }
+}

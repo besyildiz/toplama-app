@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.toplamaapp",
+  "appName": "Toplama Uygulamasi",
+  "webDir": "src",
+  "bundledWebRuntime": false
+}
